@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Pro - Ernesto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <h1 class="logo">⚡ Pokédex</h1>
+        <button class="btn-dark" onclick="darkMode()" aria-label="Activar modo oscuro">
+            🌙
+        </button>
+    </div>
+</header>
+
+<main class="app">
+
+    <!-- BUSCADOR -->
+    <section class="search-card">
+        <h2>Buscar Pokémon</h2>
+
+        <form onsubmit="event.preventDefault(); buscarPokemon();">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="inputPokemon" 
+                    placeholder="Escribe un Pokémon (ej: charizard)"
+                    required
+                >
+                <button type="submit">Buscar</button>
+            </div>
+        </form>
+
+        <button class="btn-random" onclick="obtenerPokemon()">
+            🎲 Aleatorio
+        </button>
+    </section>
+
+    <!-- LOADING -->
+    <div id="loader" class="loader hidden"></div>
+
+    <!-- RESULTADO -->
+    <section class="result-card">
+        <div id="resultado"></div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 | Ernesto | Pokédex App</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
